@@ -1,29 +1,12 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.egg-info/
-
 # Virtual environment
 venv/
-.venv/
+__pycache__/
+*.pyc
 
-# Data files (large)
-*.npz
-*.npy
+# SSH keys (never commit)
+githubkey
+githubkey.pub
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Generated figures (keep only final versions)
-results_old*.png
+# Temporary files
+*.zip
+*.tmp

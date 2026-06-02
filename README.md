@@ -19,7 +19,6 @@ Three-stage computational framework for double-barrier Parisian knock-out put op
 | `run_complex_aware.py` | Complex-aware DeepONet training + inversion |
 | `run_pipeline_v3.py` | Real-only baseline pipeline |
 | `generate_figures.py` | Publication figure generation |
-| `paper_v2.md` | Manuscript |
 
 ## Quick Start
 
